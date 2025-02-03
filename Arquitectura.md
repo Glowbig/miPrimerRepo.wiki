@@ -1,3 +1,3 @@
-# Arquitectura
+# Descripción de la arquitectura
 
 Prueba
